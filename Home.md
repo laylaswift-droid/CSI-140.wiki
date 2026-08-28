@@ -1,3 +1,3 @@
 # **CSI-140** **Welcome**
 
-Welcome to LSwift's CSI-140 Tech Journal! This page will include notes, resources, links, deliverables, and any other relevant information associated with Champlain College CSI-140: Programming C++.
+This is LSwift's GitHub Wiki for Champlain College CSI-140: Introduction to Programming. You will find my resources, notes, labs, deliverables, and other materials associated with the course.
