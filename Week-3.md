@@ -12,4 +12,4 @@ Simple Trip Cost Calculator Discussion: Write a program to help a user calculate
 
 The program will calculate the total fuel cost, the total food cost, and the total trip cost
 
-[Simple Trip Cost Calculator]()
+[Simple Trip Cost Calculator](https://github.com/laylaswift-droid/CSI-140/blob/main/tripCalculator.cpp)
