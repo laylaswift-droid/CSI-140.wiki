@@ -1,4 +1,4 @@
-## **Introduction** **to** **Pseudocode** **and** **Flowcharts**
+## **Console** **Programming,** **Algorithm** **Design,** **and** **Implementation**
 
 Group discussion on the correct way to write a wage calculator
 [My Solution](https://github.com/laylaswift-droid/CSI-140/blob/main/wageCalculator.cpp)
