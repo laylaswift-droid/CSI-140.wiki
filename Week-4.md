@@ -1,1 +1,6 @@
 ## **Strings,** **Casting,** **Random** **numbers**
+
+[Random Number Calculator](
+
+The monthly deposit calculator took a bit more effort. I struggled to find the correct way to write the long calculation, but eventually figured it out. I was overcomplicating things. 
+[Monthly Deposit Calculator](
