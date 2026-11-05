@@ -5,6 +5,6 @@ We covered functions, but had a fun class right before Halloween and got to play
 * [Jackolantern!](https://github.com/laylaswift-droid/CSI-140/blob/main/ColorsInputValidation.cpp)
 
 #Function
-[Falling Distance](
+* [Falling Distance](https://github.com/laylaswift-droid/CSI-140/blob/main/fallingDistance.cpp)
 
 
