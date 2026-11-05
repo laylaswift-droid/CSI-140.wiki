@@ -1,1 +1,3 @@
-More functions and slicing?
+## **Functions** **&** **Slicing**
+
+[Cylinder Function](
